@@ -7,6 +7,7 @@ For onboarding on this project, we suggest the following resources:
 ## Basic information for accessing the Binary Analysis field.
 * [Practical Binary Analysis](https://www.pdfdrive.com/practical-binary-analysis-build-your-own-linux-tools-for-binary-instrumentation-analysis-and-disassembly-e158534629.html) by Dennis Andriesse - Great for initial start in the Binary Analysis subject.
 * [MOOC course for fuzzing by Code Intelligence](https://academy.code-intelligence.com/p/fuzzing-101) by Code Intelligence
+* [Getting started with Dynamic Binary Analysis](https://blog.n0p.me/2018/03/2018-03-27-dynamic-binary-analysis/) - short article
 
 ## Research that RIVER is based upon
 
