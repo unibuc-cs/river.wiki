@@ -9,6 +9,7 @@ For onboarding on this project, we suggest the following resources:
 * [MOOC course for fuzzing by Code Intelligence](https://academy.code-intelligence.com/p/fuzzing-101) by Code Intelligence
   - The first two parts are very broad, while the third, it is practical, but it assumes some experience with low level developement.
 * [Getting started with Dynamic Binary Analysis](https://blog.n0p.me/2018/03/2018-03-27-dynamic-binary-analysis/) - short article
+* [The Fuzzing Book](https://www.fuzzingbook.org)
 
 ## Research that RIVER is based upon
 
