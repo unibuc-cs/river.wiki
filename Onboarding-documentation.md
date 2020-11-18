@@ -36,6 +36,8 @@ Scientific publications related to River can be found below (in **bold** are the
 
 ![Karonte](https://ibb.co/VQ3q7Lt)
 
+- [Literature review october 2020](https://1drv.ms/p/s!AnTrX-2zU9L5lgAz5EQLqtAWSYUg)
+
 ## Further research in the field
 
 - [FuzzConn 2020](https://www.fuzzcon.eu/event-recap-20200908)
