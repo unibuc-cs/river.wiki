@@ -9,7 +9,11 @@ For onboarding on this project, we suggest the following resources:
 * [MOOC course for fuzzing by Code Intelligence](https://academy.code-intelligence.com/p/fuzzing-101) by Code Intelligence
   - The first two parts are very broad, while the third, it is practical, but it assumes some experience with low level developement.
 * [Getting started with Dynamic Binary Analysis](https://blog.n0p.me/2018/03/2018-03-27-dynamic-binary-analysis/) - short article
+
+## Basic introduction to fuzzing 
 * [The Fuzzing Book](https://www.fuzzingbook.org)
+* [IoT Platform Fuzzing:​ Lessons learned](https://1drv.ms/p/s!AnTrX-2zU9L5l1R-KqZedODeAxNV?e=QVPZHG)
+* [December 2020 IOT FUZZING - A SURVEY OF TWO RECENT APPROACHES​](https://1drv.ms/p/s!AnTrX-2zU9L5lyw6D-eLEc1MOrlT?e=nSbP7c)
 
 ## Research that RIVER is based upon
 
