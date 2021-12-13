@@ -26,32 +26,29 @@ Aceasta etapa a fost una foarte scurta, cu o singura activitate.
 
 Activitate 1.1 - Familiarizarea echipei cu domeniul si state-of-the-art
 
-Intreaga echipa s-a informat intens despre ultimele realizari din domeniu. Ca o incununare a acestor eforturi, am structurat informatiile si le-am facut puplice intr-o sesiune de prezentare a State-of-the-Art în Fuzzing pe 16.12.2020
-     https://www.facebook.com/events/2519770204982164
-la care au participat aproximativ 40 de membrii ai comunității de Software Engineering din România, atât profesioniși, cercetători, cât și studenți.
+Intreaga echipa s-a informat intens despre ultimele realizari din domeniu. Ca o incununare a acestor eforturi, am structurat informatiile si le-am facut puplice intr-o sesiune de prezentare a [State-of-the-Art în Fuzzing pe 16.12.2020](https://www.facebook.com/events/2519770204982164) la care au participat aproximativ 40 de membrii ai comunității de Software Engineering din România, atât profesioniși, cercetători, cât și studenți.
 
 ### Etapa 2
 
 Etapa 2 a avut planificate urmatoarele activitati:
-
-Activitate 2.1 Specificații pentru testare smart-home
-Activitate 2.2 Implementare pentru testare distribuită 
-Activitate 2.3 Implementare middleware 
-Activitate 2.4 Benchmark pentru testarea aplicației
-Activitate 2.5 Prima versiune a platformei web de testare 
+* Activitate 2.1 Specificații pentru testare smart-home
+* Activitate 2.2 Implementare pentru testare distribuită 
+* Activitate 2.3 Implementare middleware 
+* Activitate 2.4 Benchmark pentru testarea aplicației
+* Activitate 2.5 Prima versiune a platformei web de testare 
 
 Toate aceste activitati a fost realizate in totalitate.
 
-Descrierea realizarii lor este prezentat in Raportul Stiintific si Tehnic din decembrie 2021, care este public si poate fi descarcat de [aici](https://dl.dropbox.com/s/qezow4fcpazhiwc/Raportul-stiintific-si-tehnic-2021-SASHA.pdf)
+Descrierea realizarii lor este prezentat in Raportul Stiintific si Tehnic din decembrie 2021, care este public si poate fi descarcat de [aici](https://dl.dropbox.com/s/qezow4fcpazhiwc/Raportul-stiintific-si-tehnic-2021-SASHA.pdf).
+
 Activitate 2.6 Diseminare și informare 
 
 Dintre activitățile de diseminare și informare ale etapei 2 amintim următoarele:
+prezentare către comunitatea științifică - „Emulating IoT Devices for Security Assessment” - 
+* Workshop tehnic “GDB for Binary Program Analysis: Basics and Beyond” pe 28.10.2021 - un workshop practic pe subiectul analizei binarelor folosind GDB
+* Prezentare în cadrul Sesiunii de Comunicări Științifice Studențești a FMI - Abstract book a proiectului RiverIoT.
 
-●	prezentare către comunitatea științifică - „Emulating IoT Devices for Security Assessment” - 
-●	Workshop tehnic “GDB for Binary Program Analysis: Basics and Beyond” pe 28.10.2021 - un workshop practic pe subiectul analizei binarelor folosind GDB
-●	Prezentare în cadrul Sesiunii de Comunicări Științifice Studențești a FMI - Abstract book a proiectului RiverIoT.
-
-Nu in ultimul rand, am publicat si prezentat comunitatii internationale urmatoarele articole in conferinte si workshopuri de prestigiu:
+Nu in ultimul rand, *am publicat si prezentat* comunitatii internationale urmatoarele articole in conferinte si workshopuri de prestigiu:
 
 - C. Paduraru, R. Cristea, E. Staniloiu. [RiverIoT - a Framework Proposal for Fuzzing IoT Applications](https://dl.dropbox.com/s/jduj2g1xe3bv4hb/serp4iot.pdf). In Proc. of 3rd Int. Workshop on Software Engineering Research & Practices for the Internet of Things (SERP4IoT'21), co-located with ICSE'21, pp. 52-58, IEEE, 2021.
 - C. Paduraru, M. Paduraru, A. Stefanescu. [RiverFuzzRL — An Open-Source Tool to Experiment with Reinforcement Learning for Fuzzing](http://alin.stefanescu.eu/publications/pdf/icst21.pdf). In Proc. of 14th IEEE Conf. on Software Testing, Verification and Validation (ICST'21), pp. 430-435, IEEE, 2021.
