@@ -6,4 +6,4 @@
 
 [SASHA Workshops: GDB: Basics and Beyond](https://ctipub-my.sharepoint.com/:f:/g/personal/razvan_deaconescu_upb_ro/ElA-73JwdqVJjEChGrJ5QGoBemKSGQiEt8HUK6f4JmHUoQ?e=7CvB0w) (October 28, 2021)
 
-[SASHA Talks: Security Assessment of Interconnected Devices](https://ctipub-my.sharepoint.com/:f:/r/personal/razvan_deaconescu_upb_ro/Documents/Projects/SASHA/SASHA%20Talks/2022-06-09%20-%20Security%20Assessment%20of%20Interconnected%20Devices?csf=1&web=1&e=JCjdWT) | [Presentation Slides](https://docs.google.com/presentation/d/18ElaVmH_DSm457SoRRCt3YzQ4nlsxezZKLJ1neCDIC8/edit?usp=sharing) (June 9, 2022)
+[SASHA Talks: Security Assessment of Interconnected Devices](https://ctipub-my.sharepoint.com/:v:/g/personal/razvan_deaconescu_upb_ro/EVWDJ_ulXFhHtOb_mdaJ44oB5fuAKe-bGh7ImNVaQz3bgA?e=vr7tOL) | [Presentation Slides](https://docs.google.com/presentation/d/18ElaVmH_DSm457SoRRCt3YzQ4nlsxezZKLJ1neCDIC8/edit?usp=sharing) (June 9, 2022)
