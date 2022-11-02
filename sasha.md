@@ -48,6 +48,21 @@ prezentare către comunitatea științifică - „Emulating IoT Devices for Secu
 * Workshop tehnic “GDB for Binary Program Analysis: Basics and Beyond” pe 28.10.2021 - un workshop practic pe subiectul analizei binarelor folosind GDB
 * Prezentare în cadrul Sesiunii de Comunicări Științifice Studențești a FMI - Abstract book a proiectului RiverIoT.
 
+### Etapa 3
+
+Etapa 3 a avut planificate urmatoarele activitati:
+* Activitate 3.1 Documentație
+* Activitate 3.2 Optimizare backend și middleware
+* Activitate 3.3 Testare finală 
+* Activitate 3.4 Studiu extindere pentru alte sisteme IoT
+* Activitate 3.5 Diseminare și informare
+
+Dintre activitățile de diseminare și informare ale etapei 3 amintim următoarea prezentare către comunitatea științifică - „Workshop: Interconnected Device Fuzzing” - pe 09.06.2022 - un workshop în care au fost prezentate cele mai importante aspecte atinse în activitățile acestui proiect.
+
+Toate aceste activitati a fost realizate in totalitate.
+
+Descrierea realizarii lor este prezentat in Raportul Stiintific si Tehnic din octombrie 2022, care este public si poate fi descarcat de [aici](https://www.dropbox.com/s/zd5hly3sfszaxh8/Raportul-stiintific-si-tehnic-2022-SASHA.pdf?dl=0).
+
 Nu in ultimul rand, *am publicat si prezentat* comunitatii internationale urmatoarele articole in conferinte si workshopuri de prestigiu:
 
 - C. Paduraru, R. Cristea, E. Staniloiu. [RiverIoT - a Framework Proposal for Fuzzing IoT Applications](https://dl.dropbox.com/s/jduj2g1xe3bv4hb/serp4iot.pdf). In Proc. of 3rd Int. Workshop on Software Engineering Research & Practices for the Internet of Things (SERP4IoT'21), co-located with ICSE'21, pp. 52-58, IEEE, 2021.
