@@ -14,9 +14,9 @@ Sunt doua obiective mari ale proiectului:
 
 Principalul rezultat va fi o soluție software open-source pentru a testa aplicațiile IoT (Internet-of-Things) în general, cu accent pe sistemele de casă inteligentă.
 
-## Starea actuala a proiectului
+## Structura proiectului
 
-Managementul proiectului este structurat pe 3 etape, corespunzatoare celor 3 ani calendaristici: Etapa 1 a avut loc in ultimele luni din 2020. Etapa 2 in 2021, iar Etapa 3 (finala) se va desfasura in primele 9 luni din 2022.
+Managementul proiectului este structurat pe 3 etape, corespunzatoare celor 3 ani calendaristici: Etapa 1 a avut loc in ultimele luni din 2020. Etapa 2 in 2021, iar Etapa 3 (finala) in primele 9 luni din 2022.
 
 Mai jos descriem activitatile planificate pana acum si realizarea lor:
 
@@ -61,7 +61,7 @@ Dintre activitățile de diseminare și informare ale etapei 3 amintim următoar
 
 Toate aceste activitati a fost realizate in totalitate.
 
-Descrierea realizarii lor este prezentat in Raportul Stiintific si Tehnic din octombrie 2022, care este public si poate fi descarcat de [aici](https://www.dropbox.com/s/zd5hly3sfszaxh8/Raportul-stiintific-si-tehnic-2022-SASHA.pdf?dl=0).
+Descrierea realizarii lor este prezentat in Raportul Stiintific si Tehnic din octombrie 2022, care este public si poate fi descarcat de [aici](https://dl.dropbox.com/s/zd5hly3sfszaxh8/Raportul-stiintific-si-tehnic-2022-SASHA.pdf).
 
 Nu in ultimul rand, *am publicat si prezentat* comunitatii internationale urmatoarele articole in conferinte si workshopuri de prestigiu:
 
@@ -71,3 +71,10 @@ Nu in ultimul rand, *am publicat si prezentat* comunitatii internationale urmato
 - A. Ilie, M. Popescu, A. Stefanescu. [EvoBA: An Evolution Strategy as a Strong Baseline for Black-Box Adversarial Attacks](http://alin.stefanescu.eu/publications/pdf/iconip21.pdf). In Proc. of 28th Int. Conf. on Neural Information Processing (ICONIP'21), pp. 188-200, LNCS 13110, Springer, 2021
 - C. Paduraru, M. Paduraru, A. Stefanescu. [Automated game testing using computer vision methods](http://alin.stefanescu.eu/publications/pdf/ase4games21.pdf). In Proc. of the 1st Int. Workshop on Automated Software Engineering for Computer Games (ASE4Games'21), co-located with ASE'21, pp. 65-72, IEEE, 2021.
 - C. Paduraru, M. Paduraru, A. Stefanescu. [RiverGame — a game testing tool using artificial intelligence](http://alin.stefanescu.eu/publications/pdf/icst22.pdf). In Proc. of 15th IEEE Conf. on Software Testing, Verification and Validation (ICST'22), pp. 422-432, IEEE, 2022.
+
+## Prezentare a rezultatelor obținute în cadrul proiectului pe intelesul publicului larg
+
+Motivația proiectului SASHA a fost identificarea unor metode mai bune de testare a aplicațiilor software IoT si in particular smart home (casa inteligenta). În general spațiul IoT este caracterizat de o multitudine de dispozitive de la producători diferiți, care trebuie orchestrate de către un hub. Multitudinea de producători atrage și un grad variat al testării și verificării software a fiecărui dispozitiv în parte, dar produce și o creștere exponențială de scenarii de testare din cauza diferitelor permutări de dispozitive care se pot regăsit într-o rețea smart-home. Astfel, deși dispozitivele pot fi inter-compatibile, este aproape imposibil ca fiecare scenariu de incompatibilitate să fie verificat de producători. Software-ul livrat pe dispozitive este de cele mai multe ori proprietar companiei (deci nu există acces la codul sursă), ci doar la codul binar, care este mai dificil de testat.
+
+In proiectul SASHA am dezvoltat platforma software RiverIoT, distribuita gratuit in regim open-source. Ca o prima functionalitate, acesta este un program de testare care citește codul binar și identifică punctele de input și output ale acestuia. RiverIoT produce date pentru acest software și urmărește output-ul în vederea identificării rezultatelor neașteptate, și deci a defectelor software. Ca o functionalitate avansata, RiverIoT devine un mediu de testare prin care principiile de testare a codului binar să fie aplicate unei întregi rețele de dispozitive IoT, pentru care nu avem acces decât la codul binar. Astfel, spre deosebire de abordări anterioare, RiverIoT nu testează doar dispozitivele individuale, ci și rețeaua ca un întreg, precum și comunicarea dintre dispozitive. Un al doilea rezultat al proiectului a fost realizarea un set de aplicații mock-IoT care servesc drept baseline pentru testarea în contextul IoT.
+
